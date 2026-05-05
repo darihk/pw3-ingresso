@@ -22,10 +22,10 @@ public class Filme {
     @Column(name = "TX_NOME")
     private String nome;
 
-    @Column(name = "TX_DURACAO")
-    private Duration duracao;
+    @Column(name = "NR_DURACAO")
+    private Integer duracao;
 
-    @Column(name = "TX_ANO")
+    @Column(name = "NR_ANO")
     private Integer ano;
 
     @Column(name = "TX_CAPA")
@@ -36,11 +36,11 @@ public class Filme {
     private CategoriaFilmeEnum categoria;
 
     @Enumerated(EnumType.STRING)
-    @Column(name = "TX_CLASSIFICACAO")
+    @Column(name = "TP_CLASSIFICACAO")
     private ClassificacaoIndicativaEnum classificacao;
 
     @Enumerated(EnumType.STRING)
-    @Column(name = "TX_EMCARTAZ")
+    @Column(name = "CHK_EM_CARTAZ")
     private SimNaoEnum emCartaz;
 
     @Column(name = "TX_DIRETOR")
@@ -52,6 +52,6 @@ public class Filme {
     @Column(name = "TX_DESCRICAO")
     private String descricao;
 
-    @Column(name = "TX_AVALIACAO")
+    @Column(name = "NR_AVALIACAO")
     private Double avaliacao;
 }
